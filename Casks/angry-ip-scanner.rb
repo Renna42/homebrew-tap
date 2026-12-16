@@ -1,9 +1,9 @@
 cask "angry-ip-scanner" do
   arch arm: "Arm64", intel: "X86"
 
-  version "3.10.0"
-  sha256 arm:   "4047730a0dd8f8617bdc876d72b55b54b16ad4243c05793cb85bed9c945ec885",
-         intel: "0917fdca45ac90d786f3b927275f9a797c089580e3b12218ebd53edfe9e061ae"
+  version "3.12.2"
+  sha256 arm:   "d27ba31ed018fdb2230f03b57d0a4bc568d31bd6da694d8150c58fcb9862839b",
+         intel: "7b348837ad76ccf035360009f24b77e33bc2d80e1324b5084df946c1106c5ab9"
 
   url "https://github.com/angryip/ipscan/releases/download/#{version}/ipscan-#{version}-mac#{arch}.zip"
   name "Angry IP Scanner"
