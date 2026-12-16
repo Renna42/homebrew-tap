@@ -11,7 +11,14 @@ cask "orcastudio" do
   homepage "https://github.com/jarczakpawel/OrcaStudio"
 
   livecheck do
-    skip "Manually maintained or pinned version"
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)-([^-]+)$/i)
+    strategy :github_latest do |json, regex|
+      match = json["tag_name"]&.match(regex)
+      next if match.blank?
+
+      "#{match[1]},#{match[2]}"
+    end
   end
 
   depends_on :macos
