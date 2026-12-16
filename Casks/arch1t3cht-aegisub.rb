@@ -1,9 +1,9 @@
 cask "arch1t3cht-aegisub" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.5.0,migration05-01"
-  sha256 arm:   "a82fbdd2e8f2970acc3a3e18962874fe1d03cfd4a4c4d1446af5c354c7ca67f7",
-         intel: "349d44e50c3f669ffb53def044f4c9cb479be0007e6f7f1eada4aba08ce8a800"
+  version "3.5.1,migration06-01"
+  sha256 arm:   "0d87694b59759f36a2ff2dfba9bc5112255487a16f29a422f37a307d3f6ab5c3",
+         intel: "20a119b01e6dbd002b829d99ed722a9322a69f887d9239846e84b2ad5e77aeb3"
 
   url "https://github.com/arch1t3cht/Aegisub/releases/download/#{version.csv.second}/macOS.#{arch}.Release.-.ad-hoc.installer.zip"
   name "arch1t3cht's Aegisub \"fork\""
