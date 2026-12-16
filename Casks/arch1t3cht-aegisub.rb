@@ -10,6 +10,8 @@ cask "arch1t3cht-aegisub" do
   desc "Cross-platform advanced subtitle editor, with new feature branches"
   homepage "https://github.com/arch1t3cht/Aegisub/"
 
+  no_autobump! because: :incompatible_version_format
+
   conflicts_with cask: "aegisub"
   depends_on macos: :ventura
 
