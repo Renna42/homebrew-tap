@@ -10,8 +10,6 @@ cask "orcastudio" do
   desc "Fork of Bambu Studio with OrcaSlicer changes applied"
   homepage "https://github.com/jarczakpawel/OrcaStudio"
 
-  no_autobump! because: :incompatible_version_format
-
   depends_on :macos
 
   app "OrcaStudio.app"
