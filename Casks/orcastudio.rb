@@ -10,6 +10,10 @@ cask "orcastudio" do
   desc "Fork of Bambu Studio with OrcaSlicer changes applied"
   homepage "https://github.com/jarczakpawel/OrcaStudio"
 
+  livecheck do
+    skip "Manually maintained or pinned version"
+  end
+
   depends_on :macos
 
   app "OrcaStudio.app"
