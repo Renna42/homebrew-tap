@@ -5,13 +5,10 @@ cask "splayer-next@beta" do
   sha256 arm:   "2a87223959255ddee36ee6863e1fe9d646b48e5ed26779e8cabb335bf9e8212b",
          intel: "163ceb8006560095fc045dc7b5e53b1c7327ea24ce47448eebfb956811118fb8"
 
-  depends_on :macos
   url "https://github.com/SPlayer-Dev/SPlayer-Next/releases/download/v#{version}/SPlayer-Next-#{version}-#{arch}.dmg"
   name "SPlayer-Next"
   desc "Cross-platform desktop music player"
   homepage "https://splayer-next.imsyy.top/"
-
-  app "SPlayer-Next.app"
 
   livecheck do
     url :url
@@ -27,6 +24,10 @@ cask "splayer-next@beta" do
       end
     end
   end
+
+  depends_on :macos
+
+  app "SPlayer-Next.app"
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/top.imsyy.splayer-next.sfl*",
