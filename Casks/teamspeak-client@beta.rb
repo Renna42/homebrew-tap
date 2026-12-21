@@ -1,9 +1,9 @@
 cask "teamspeak-client@beta" do
   arch arm: "arm", intel: "intel"
 
-  version "6.0.0-beta4.1"
-  sha256 arm:   "7107fe5f524c2c8c280af7fb15fefbe41ecfb5ca1b6d1fe949435ed5414e7f27",
-         intel: "cdc03c43bd13c52ae97c2716f3ce9fea0325cb3e458a9955f2b6b12eaccaf54d"
+  version "6.0.0-beta5.3"
+  sha256 arm:   "45c0f543a963424feeaf6ebb430434668d61b6182eaebdd2f86abe380aed6c07",
+         intel: "8f5bc6583c2870fad151e7089edc3ca758491313412dd11d8bec6389be13abc8"
 
   url "https://files.teamspeak-services.com/pre_releases/client/#{version}/teamspeak-client-#{arch}.dmg"
   name "TeamSpeak Beta"
