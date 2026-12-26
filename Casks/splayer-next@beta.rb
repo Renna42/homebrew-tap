@@ -25,7 +25,7 @@ cask "splayer-next@beta" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "SPlayer-Next.app"
 
